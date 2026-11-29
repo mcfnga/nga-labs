@@ -1,0 +1,67 @@
+<!-- Detail Doors card (Experiment 09) for the NGA Labs page.
+     1. Paste the @keyframes and class lines into the <style> block, before ".still .card *".
+     2. Paste the <li> block inside <ul class="grid">, after the True to Size card.
+     3. In links.js add:  "detail-doors": "https://your-live-address/"
+        Leave it as "" and the card shows "Coming soon". -->
+
+<style>
+@keyframes dd-pickk{0%,100%{opacity:1}8%,14%{opacity:.25}20%{opacity:1}}
+@keyframes dd-flyk{0%,8%{transform:translate(0,0) scale(1);opacity:0}14%{opacity:1;transform:translate(0,0) scale(1)}50%,62%{transform:translate(124px,162px) scale(3.135,3.163);opacity:1}72%,100%{transform:translate(124px,162px) scale(3.135,3.163);opacity:0}}
+@keyframes dd-showk{0%,56%{opacity:0}66%,94%{opacity:1}100%{opacity:0}}
+@keyframes dd-hopk{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.dd-pick{animation:dd-pickk 6s ease-in-out infinite}
+.dd-fly{animation:dd-flyk 6s cubic-bezier(.6,0,.2,1) infinite}
+.dd-show{animation:dd-showk 6s ease-in-out infinite}
+.dd-tag{animation:dd-showk 6s ease-in-out infinite}
+.dd-hop{animation:dd-hopk 2.4s ease-in-out infinite}
+</style>
+
+<li class="exp-item">
+<a class="exp" data-key="detail-doors">
+<span class="frame"><span class="scale">
+<div class="card" style="width: 1200px; height: 675px; position: relative; overflow: hidden; box-sizing: border-box; background: #FFFFFF; color: #000000; font-family:'Barlow Semi Condensed',Arial,sans-serif;font-weight:300">
+<div aria-hidden="true" class="m" style="position: absolute; top: 0; right: 0; width: 640px; height: 675px; overflow: hidden">
+<div style="position:absolute;left:56px;top:84px;width:220px;height:260px;border:14px solid #151513;box-sizing:content-box;overflow:hidden">
+<div style="position:absolute;inset:0;background:#D9E3F5"></div><div style="position:absolute;left:146px;top:16px;width:68px;height:68px;border-radius:50%;background:#0047BB"></div><div style="position:absolute;left:-30px;top:120px;width:170px;height:120px;border-radius:50%;background:#151513"></div><div style="position:absolute;left:90px;top:140px;width:190px;height:120px;border-radius:50%;background:#151513"></div><div style="position:absolute;left:0;right:0;bottom:0;height:80px;background:#0047BB"></div><div style="position:absolute;left:30px;bottom:26px;width:60px;height:8px;background:#FFFFFF"></div>
+<div style="position:absolute;left:72px;top:0;bottom:0;width:2px;background:#FFFFFF;opacity:.8"></div><div style="position:absolute;left:145px;top:0;bottom:0;width:2px;background:#FFFFFF;opacity:.8"></div><div style="position:absolute;top:86px;left:0;right:0;height:2px;background:#FFFFFF;opacity:.8"></div><div style="position:absolute;top:172px;left:0;right:0;height:2px;background:#FFFFFF;opacity:.8"></div>
+<div class="dd-pick" style="position:absolute;left:146px;top:0;width:74px;height:86px;box-sizing:border-box;border:5px solid #151513;background:rgba(255,255,255,.12)"></div>
+</div>
+<div class="dd-fly" style="position:absolute;z-index:2;left:216px;top:98px;width:74px;height:86px;overflow:hidden;transform-origin:0 0;box-shadow:0 0 0 3px #151513">
+<div style="position:absolute;left:-146px;top:0;width:220px;height:260px"><div style="position:absolute;inset:0;background:#D9E3F5"></div><div style="position:absolute;left:146px;top:16px;width:68px;height:68px;border-radius:50%;background:#0047BB"></div><div style="position:absolute;left:-30px;top:120px;width:170px;height:120px;border-radius:50%;background:#151513"></div><div style="position:absolute;left:90px;top:140px;width:190px;height:120px;border-radius:50%;background:#151513"></div><div style="position:absolute;left:0;right:0;bottom:0;height:80px;background:#0047BB"></div><div style="position:absolute;left:30px;bottom:26px;width:60px;height:8px;background:#FFFFFF"></div></div>
+</div>
+<div style="position:absolute;left:330px;top:250px;width:232px;height:272px;border:10px solid #151513;box-sizing:content-box;background:#F9F8F5;overflow:hidden">
+<div class="dd-show" style="position:absolute;inset:0">
+<div style="position:absolute;inset:0;background:#D9E3F5"></div>
+<div style="position:absolute;left:96px;top:40px;width:120px;height:120px;border-radius:50%;background:#0047BB"></div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:78px;background:#80A3DD;border-top:6px solid #151513"></div>
+<div style="position:absolute;left:34px;bottom:62px;width:46px;height:22px;background:#151513;clip-path:polygon(0 0,100% 0,82% 100%,18% 100%)"></div>
+<div style="position:absolute;left:54px;bottom:84px;width:4px;height:44px;background:#151513"></div>
+<div style="position:absolute;left:58px;bottom:88px;width:26px;height:36px;background:#FFFFFF;clip-path:polygon(0 0,100% 100%,0 100%)"></div>
+</div>
+</div>
+<div class="dd-tag" style="position:absolute;left:330px;top:560px;font-weight:800;font-size:15px;letter-spacing:2px;text-transform:uppercase;color:#0047BB">8 cm piece &rarr; 0.9 m painting</div>
+<div style="position:absolute;left:56px;top:410px;display:flex;align-items:center;gap:8px">
+<div class="dd-hop" style="width:34px;height:34px;box-shadow:0 0 0 3px #151513;background:#D9E3F5;background-image:radial-gradient(circle at 70% 30%,#0047BB 8px,transparent 9px)"></div>
+<span style="font-weight:800;font-size:18px;color:#151513">&rarr;</span>
+<div class="dd-hop" style="width:34px;height:34px;box-shadow:0 0 0 3px #151513;background:#80A3DD;background-image:linear-gradient(#151513,#151513);background-size:100% 4px;background-repeat:no-repeat;background-position:0 70%;animation-delay:.2s"></div>
+<span style="font-weight:800;font-size:18px;color:#151513">&rarr;</span>
+<div class="dd-hop" style="width:34px;height:34px;box-shadow:0 0 0 3px #151513;background:#151513;background-image:radial-gradient(circle,#FFFFFF 6px,transparent 7px);animation-delay:.4s"></div>
+<span style="font-weight:800;font-size:18px;color:#151513">&rarr;</span>
+<div class="dd-hop" style="width:34px;height:34px;box-shadow:0 0 0 3px #0047BB;background:#FFFFFF;background-image:linear-gradient(45deg,#0047BB 25%,transparent 25%,transparent 75%,#0047BB 75%);background-size:17px 17px;animation-delay:.6s"></div>
+</div>
+</div>
+<div style="position: absolute; left: 72px; top: 72px; bottom: 64px; width: 470px; display: flex; flex-direction: column; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-family:'Barlow Semi Condensed',Arial,sans-serif;font-weight:800; font-size: 15px; letter-spacing: 3px; text-transform: uppercase; color: #0047BB">Experiment 09</p>
+<div style="width: 56px; height: 3px; background: #0047BB"></div>
+<h2 style="margin: 0; font-family:'Newsreader',Georgia,serif; font-weight: 300; font-size: 84px; line-height: 0.98; letter-spacing: -0.5px">Detail Doors</h2>
+<p style="margin: 0; font-size: 26px; line-height: 1.3; color: #3D3D3D; max-width: 430px">Tap any piece of an artwork and step through it into a whole new work that looks like it.</p>
+</div>
+<img src="assets/nga-logo-black.svg" alt="National Gallery of Art" style="width: 205px; height: auto; display: block">
+</div>
+</div>
+</span></span>
+<span class="soon" hidden>Coming soon</span>
+<span class="cap" aria-hidden="true"><span class="cap-t">Detail Doors</span><span class="cap-d">Tap any piece of an artwork and step through it into a whole new work that looks like it.</span></span>
+</a>
+</li>
