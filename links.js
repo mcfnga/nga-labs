@@ -9,5 +9,5 @@ window.EXPERIMENT_LINKS = {
   "borrowed-light": "https://nga-borrowed-light.netlify.app/",
   "wallpaper-studio": "https://wallpaper-studio-theta.vercel.app/",
   "true-to-size": "https://true-size-eight.vercel.app/",
-  "detail-doors": "https://detail-doors.vercel.app/",
+  "detail-doors": "https://mcfnga.github.io/detail-doors/",
 };
