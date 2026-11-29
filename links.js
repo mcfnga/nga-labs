@@ -10,4 +10,5 @@ window.EXPERIMENT_LINKS = {
   "wallpaper-studio": "https://wallpaper-studio-theta.vercel.app/",
   "true-to-size": "https://true-size-eight.vercel.app/",
   "detail-doors": "https://mcfnga.github.io/detail-doors/",
+  "touchscreen-kiosk": "https://artwallnga.netlify.app/",
 };
