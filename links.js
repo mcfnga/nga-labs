@@ -12,4 +12,5 @@ window.EXPERIMENT_LINKS = {
   "detail-doors": "https://mcfnga.github.io/detail-doors/",
   "touchscreen-kiosk": "https://artwallnga.netlify.app/",
   "stieglitz-key-set": "https://mcfnga.github.io/stieglitz/",
+  "gemini-gel": "https://mcfnga.github.io/gemini/",
 };
