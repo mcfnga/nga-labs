@@ -13,4 +13,5 @@ window.EXPERIMENT_LINKS = {
   "touchscreen-kiosk": "https://artwallnga.netlify.app/",
   "stieglitz-key-set": "https://mcfnga.github.io/stieglitz/",
   "gemini-gel": "https://mcfnga.github.io/gemini/",
+  "after-hours": "",
 };
