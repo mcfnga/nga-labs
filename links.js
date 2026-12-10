@@ -14,5 +14,5 @@ window.EXPERIMENT_LINKS = {
   "stieglitz-key-set": "https://mcfnga.github.io/stieglitz/",
   "gemini-gel": "https://mcfnga.github.io/gemini/",
   "after-hours": "https://mcfnga.github.io/after-hours-gallery-quest/",
-  "dogs-in-nga-art": "",
+  "dogs-in-nga-art": "https://dogsofnga.netlify.app/",
 };
