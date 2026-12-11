@@ -15,4 +15,5 @@ window.EXPERIMENT_LINKS = {
   "gemini-gel": "https://mcfnga.github.io/gemini/",
   "after-hours": "https://mcfnga.github.io/after-hours-gallery-quest/",
   "dogs-in-nga-art": "https://dogsofnga.netlify.app/",
+  "cats-in-nga-art": "https://nga-cats-timeline-dec-p4m6.vercel.app/",
 };
