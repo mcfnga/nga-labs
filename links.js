@@ -16,4 +16,5 @@ window.EXPERIMENT_LINKS = {
   "after-hours": "https://mcfnga.github.io/after-hours-gallery-quest/",
   "dogs-in-nga-art": "https://dogsofnga.netlify.app/",
   "cats-in-nga-art": "https://nga-cats-timeline-dec-p4m6.vercel.app/",
+  "fetch": "https://nga-fetch-dogs.vercel.app/",
 };

@@ -1,0 +1,65 @@
+<!-- Dogs in NGA Art card (Experiment 16) for the NGA Labs page.
+     1. Paste the @keyframes and class lines into the <style> block, before ".still .card *".
+     2. Paste the <li> block inside <ul class="grid">, after the Cats in NGA Art card.
+     3. In links.js add:  "fetch": "https://nga-fetch-dogs.vercel.app/"
+        Leave it as "" and the card shows "Coming soon". -->
+
+<style>
+@keyframes fe-dotk{0%,100%{opacity:1}50%{opacity:.55}}
+@keyframes fe-herok{0%,4%{transform:scale(1)}8%{transform:scale(1.35)}12%,92%{transform:scale(1.15)}100%{transform:scale(1)}}
+@keyframes fe-halok{0%,4%{opacity:0;transform:scale(.7)}10%{opacity:1;transform:scale(1)}16%{opacity:0;transform:scale(1.7)}100%{opacity:0;transform:scale(1.7)}}
+@keyframes fe-linek{0%,10%{stroke-dashoffset:100;opacity:1}22%,88%{stroke-dashoffset:0;opacity:1}96%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes fe-zoomk{0%,24%{transform:scale(1)}30%{transform:scale(.97)}44%,82%{transform:scale(3.2)}94%,100%{transform:scale(1)}}
+@keyframes fe-ringk{0%,44%{opacity:0;transform:scale(1.5)}50%{opacity:1;transform:scale(1)}56%{transform:scale(1.08)}62%,80%{opacity:1;transform:scale(1)}86%,100%{opacity:0;transform:scale(1)}}
+@keyframes fe-tagk{0%,50%{opacity:0;transform:translateX(-50%) scale(.3)}55%{opacity:1;transform:translateX(-50%) scale(1.12)}58%,80%{opacity:1;transform:translateX(-50%) scale(1)}86%,100%{opacity:0;transform:translateX(-50%) scale(1)}}
+@keyframes fe-wagk{0%,100%{transform:rotate(0)}50%{transform:rotate(-28deg)}}
+@keyframes fe-clockk{0%{stroke-dashoffset:0}24%{stroke-dashoffset:160}100%{stroke-dashoffset:160}}
+@keyframes fe-ptsk{0%,52%{opacity:0;transform:translateY(14px)}58%{opacity:1;transform:translateY(0)}80%{opacity:1}88%,100%{opacity:0}}
+.fe-clock{animation:fe-clockk 12s linear infinite}
+.fe-pts{animation:fe-ptsk 12s ease-out infinite}
+.fe-hero{animation:fe-herok 12s ease-in-out infinite}
+.fe-halo{animation:fe-halok 12s ease-out infinite}
+.fe-line{animation:fe-linek 12s ease-in-out infinite}
+.fe-zoom{animation:fe-zoomk 12s cubic-bezier(.6,0,.2,1.1) infinite}
+.fe-ring{animation:fe-ringk 12s ease-out infinite}
+.fe-tag{animation:fe-tagk 12s cubic-bezier(.2,1.4,.4,1) infinite}
+.fe-tail{animation:fe-wagk .35s ease-in-out infinite}
+</style>
+
+<li class="exp-item">
+<a class="exp" data-key="fetch">
+<span class="frame"><span class="scale">
+<div class="card" style="width: 1200px; height: 675px; position: relative; overflow: hidden; box-sizing: border-box; background: #000000; color: #FFFFFF; font-family:'Barlow Semi Condensed',Arial,sans-serif;font-weight:300">
+<div aria-hidden="true" class="m" style="position: absolute; top: 0; right: 0; width: 640px; height: 675px; overflow: hidden"><svg aria-hidden="true" width="640" height="675" viewBox="0 0 640 675" style="position:absolute;left:0;top:0;overflow:visible"><circle cx="470" cy="190" r="70" fill="none" stroke="#2a2a2a" stroke-width="14"/><circle class="fe-clock" cx="470" cy="190" r="70" fill="none" stroke="#dcf23a" stroke-width="14" stroke-linecap="round" stroke-dasharray="440" transform="rotate(-90 470 190)"/><g transform="translate(150 150) scale(3)" fill="#ffd23f"><ellipse cx="12" cy="16.2" rx="5.2" ry="4.4"/><ellipse cx="5.6" cy="10.4" rx="2.2" ry="2.8"/><ellipse cx="9.6" cy="6.4" rx="2.2" ry="2.9"/><ellipse cx="14.4" cy="6.4" rx="2.2" ry="2.9"/><ellipse cx="18.4" cy="10.4" rx="2.2" ry="2.8"/></g></svg><div style="position:absolute;left:400px;top:166px;width:140px;text-align:center;font-weight:800;font-size:40px;line-height:48px;color:#FFFFFF">0:37</div><div class="fe-pts" style="position:absolute;left:400px;top:276px;width:140px;text-align:center;font-weight:800;font-size:40px;color:#FFD23F">+168</div><div style="position:absolute;left:120px;top:366px;width:420px;height:264px;background:#FFB600;box-shadow:inset 0 0 0 4px #A87A00,0 18px 36px rgba(255,255,255,.08)">
+<div style="position:absolute;inset:18px;overflow:hidden;background:#D9E3F5"><div class="fe-zoom" style="position:absolute;inset:0;transform-origin:286px 190px">
+<div style="position:absolute;inset:0;background:linear-gradient(#BFD0EC,#D9E3F5 55%)"></div>
+<div style="position:absolute;left:-40px;top:120px;width:300px;height:160px;border-radius:50%;background:#80A3DD"></div>
+<div style="position:absolute;left:170px;top:138px;width:320px;height:150px;border-radius:50%;background:#6B8FCB"></div>
+<div style="position:absolute;left:0;right:0;top:196px;bottom:0;background:#C9A24A"></div>
+<div style="position:absolute;left:0;right:0;top:196px;height:6px;background:#A88533"></div>
+<div style="position:absolute;left:44px;top:70px;width:16px;height:140px;background:#5A3E22"></div>
+<div style="position:absolute;left:0;top:20px;width:104px;height:96px;border-radius:50%;background:#2E5A3A"></div>
+<div style="position:absolute;left:30px;top:-6px;width:80px;height:80px;border-radius:50%;background:#3C6E48"></div>
+<div style="position:absolute;left:150px;top:118px;width:22px;height:92px;border-radius:11px 11px 3px 3px;background:#8C3B2E"></div><div style="position:absolute;left:151px;top:98px;width:20px;height:20px;border-radius:50%;background:#E8C9A8"></div>
+<div style="position:absolute;left:180px;top:124px;width:22px;height:86px;border-radius:11px 11px 3px 3px;background:#0047BB"></div><div style="position:absolute;left:181px;top:105px;width:20px;height:20px;border-radius:50%;background:#E8C9A8"></div>
+<div style="position:absolute;left:330px;top:150px;width:60px;height:46px;background:#F9F8F5"></div><div style="position:absolute;left:322px;top:128px;width:0;height:0;border-left:38px solid transparent;border-right:38px solid transparent;border-bottom:24px solid #8C3B2E"></div>
+<svg width="34" height="24" viewBox="0 0 34 24" style="position:absolute;left:269px;top:178px;overflow:visible"><g fill="#151513"><path d="M7 9 Q8 6 12 6 L23 6 Q26 6 27 8 L28 12 Q28 15 25 15 L10 15 Q6 15 7 9Z"/><rect x="9" y="13" width="3" height="9" rx="1.2"/><rect x="14" y="13" width="3" height="9" rx="1.2"/><rect x="20" y="13" width="3" height="9" rx="1.2"/><rect x="24" y="13" width="3" height="9" rx="1.2"/><circle cx="29" cy="5.5" r="4.6"/><path d="M31 4 L34.5 6.5 L31.5 8.2Z"/><path d="M26.5 2 Q25.5 -1 28.5 0.8 L28 5Z" fill="#3D3D3D"/></g><path class="fe-tail" d="M7.5 9.5 Q3 7 2 2.5" stroke="#151513" stroke-width="2.2" fill="none" stroke-linecap="round" style="transform-origin:7.5px 9.5px"/></svg>
+</div>
+<div class="fe-ring" style="position:absolute;left:214px;top:134px;width:144px;height:112px;border:4px solid #FFB600;border-radius:18px;box-shadow:0 0 0 2px rgba(0,0,0,.25);box-sizing:border-box"></div>
+<div class="fe-tag" style="position:absolute;left:286px;top:90px;transform-origin:50% 100%;background:#FFB600;color:#151513;font-family:'Barlow Semi Condensed',Arial,sans-serif;font-weight:800;font-size:15px;letter-spacing:2px;text-transform:uppercase;padding:6px 12px;white-space:nowrap;box-shadow:0 3px 8px rgba(0,0,0,.3)">Found it!</div>
+</div></div></div>
+<div style="position: absolute; left: 72px; top: 72px; bottom: 64px; width: 470px; display: flex; flex-direction: column; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-family:'Barlow Semi Condensed',Arial,sans-serif;font-weight:800; font-size: 15px; letter-spacing: 3px; text-transform: uppercase; color: #FFD23F">Experiment 16</p>
+<div style="width: 56px; height: 3px; background: #FFD23F"></div>
+<h2 style="margin: 0; font-family:'Newsreader',Georgia,serif; font-weight: 300; font-size: 84px; line-height: 0.98; letter-spacing: -0.5px">Fetch!</h2>
+<p style="margin: 0; font-size: 26px; line-height: 1.3; color: #CFCFCF; max-width: 430px">A dog is hiding in every picture. Find it before the clock runs out: 1,749 works from the collection, from easy to tiny.</p>
+</div>
+<img src="assets/nga-logo-white.svg" alt="National Gallery of Art" style="width: 205px; height: auto; display: block">
+</div>
+</div>
+</span></span>
+<span class="soon" hidden>Coming soon</span>
+<span class="cap" aria-hidden="true"><span class="cap-t">Fetch!</span><span class="cap-d">A dog is hiding in every picture. Find it before the clock runs out: 1,749 works from the collection, from easy to tiny.</span></span>
+</a>
+</li>
