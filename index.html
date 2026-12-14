@@ -169,21 +169,16 @@ footer.site{border-top:1px solid #D9D9D6;padding:28px 0 48px;color:#3D3D3D;font-
 .ct-ring{animation:ct-ringk 12s ease-out infinite}
 .ct-tag{animation:ct-tagk 12s cubic-bezier(.2,1.4,.4,1) infinite}
 .ct-tail{animation:ct-wagk 1.6s ease-in-out infinite}
-@keyframes fe-dotk{0%,100%{opacity:1}50%{opacity:.55}}
-@keyframes fe-herok{0%,4%{transform:scale(1)}8%{transform:scale(1.35)}12%,92%{transform:scale(1.15)}100%{transform:scale(1)}}
-@keyframes fe-halok{0%,4%{opacity:0;transform:scale(.7)}10%{opacity:1;transform:scale(1)}16%{opacity:0;transform:scale(1.7)}100%{opacity:0;transform:scale(1.7)}}
-@keyframes fe-linek{0%,10%{stroke-dashoffset:100;opacity:1}22%,88%{stroke-dashoffset:0;opacity:1}96%,100%{stroke-dashoffset:0;opacity:0}}
 @keyframes fe-zoomk{0%,24%{transform:scale(1)}30%{transform:scale(.97)}44%,82%{transform:scale(3.2)}94%,100%{transform:scale(1)}}
 @keyframes fe-ringk{0%,44%{opacity:0;transform:scale(1.5)}50%{opacity:1;transform:scale(1)}56%{transform:scale(1.08)}62%,80%{opacity:1;transform:scale(1)}86%,100%{opacity:0;transform:scale(1)}}
 @keyframes fe-tagk{0%,50%{opacity:0;transform:translateX(-50%) scale(.3)}55%{opacity:1;transform:translateX(-50%) scale(1.12)}58%,80%{opacity:1;transform:translateX(-50%) scale(1)}86%,100%{opacity:0;transform:translateX(-50%) scale(1)}}
 @keyframes fe-wagk{0%,100%{transform:rotate(0)}50%{transform:rotate(-28deg)}}
-@keyframes fe-clockk{0%{stroke-dashoffset:0}24%{stroke-dashoffset:160}100%{stroke-dashoffset:160}}
-@keyframes fe-ptsk{0%,52%{opacity:0;transform:translateY(14px)}58%{opacity:1;transform:translateY(0)}80%{opacity:1}88%,100%{opacity:0}}
-.fe-clock{animation:fe-clockk 12s linear infinite}
+@keyframes fe-bark{0%{transform:scaleX(1)}44%{transform:scaleX(.62)}100%{transform:scaleX(.62)}}
+@keyframes fe-ptsk{0%,52%{opacity:0;transform:translateY(16px) rotate(0)}58%{opacity:1;transform:translateY(0) rotate(-4deg)}80%{opacity:1}88%,100%{opacity:0}}
+@keyframes fe-chipk{0%,50%{background:#171717;color:#fff}56%,86%{background:#B4E3DB;color:#171717}92%,100%{background:#171717;color:#fff}}
+.fe-bar{animation:fe-bark 12s linear infinite}
 .fe-pts{animation:fe-ptsk 12s ease-out infinite}
-.fe-hero{animation:fe-herok 12s ease-in-out infinite}
-.fe-halo{animation:fe-halok 12s ease-out infinite}
-.fe-line{animation:fe-linek 12s ease-in-out infinite}
+.fe-chip{animation:fe-chipk 12s step-end infinite}
 .fe-zoom{animation:fe-zoomk 12s cubic-bezier(.6,0,.2,1.1) infinite}
 .fe-ring{animation:fe-ringk 12s ease-out infinite}
 .fe-tag{animation:fe-tagk 12s cubic-bezier(.2,1.4,.4,1) infinite}
@@ -939,9 +934,10 @@ footer.site{border-top:1px solid #D9D9D6;padding:28px 0 48px;color:#3D3D3D;font-
 <li class="exp-item">
 <a class="exp" data-key="fetch">
 <span class="frame"><span class="scale">
-<div class="card" style="width: 1200px; height: 675px; position: relative; overflow: hidden; box-sizing: border-box; background: #000000; color: #FFFFFF; font-family:'Barlow Semi Condensed',Arial,sans-serif;font-weight:300">
-<div aria-hidden="true" class="m" style="position: absolute; top: 0; right: 0; width: 640px; height: 675px; overflow: hidden"><svg aria-hidden="true" width="640" height="675" viewBox="0 0 640 675" style="position:absolute;left:0;top:0;overflow:visible"><circle cx="470" cy="190" r="70" fill="none" stroke="#2a2a2a" stroke-width="14"/><circle class="fe-clock" cx="470" cy="190" r="70" fill="none" stroke="#dcf23a" stroke-width="14" stroke-linecap="round" stroke-dasharray="440" transform="rotate(-90 470 190)"/><g transform="translate(150 150) scale(3)" fill="#ffd23f"><ellipse cx="12" cy="16.2" rx="5.2" ry="4.4"/><ellipse cx="5.6" cy="10.4" rx="2.2" ry="2.8"/><ellipse cx="9.6" cy="6.4" rx="2.2" ry="2.9"/><ellipse cx="14.4" cy="6.4" rx="2.2" ry="2.9"/><ellipse cx="18.4" cy="10.4" rx="2.2" ry="2.8"/></g></svg><div style="position:absolute;left:400px;top:166px;width:140px;text-align:center;font-weight:800;font-size:40px;line-height:48px;color:#FFFFFF">0:37</div><div class="fe-pts" style="position:absolute;left:400px;top:276px;width:140px;text-align:center;font-weight:800;font-size:40px;color:#FFD23F">+168</div><div style="position:absolute;left:120px;top:366px;width:420px;height:264px;background:#FFB600;box-shadow:inset 0 0 0 4px #A87A00,0 18px 36px rgba(255,255,255,.08)">
-<div style="position:absolute;inset:18px;overflow:hidden;background:#D9E3F5"><div class="fe-zoom" style="position:absolute;inset:0;transform-origin:286px 190px">
+<div class="card" style="width: 1200px; height: 675px; position: relative; overflow: hidden; box-sizing: border-box; background: #FFFFFF; color: #171717; font-family:'Helvetica Neue',Helvetica,Arial,sans-serif">
+<div aria-hidden="true" class="m" style="position:absolute;top:0;right:0;width:640px;height:675px;overflow:hidden">
+<div style="position:absolute;left:20px;top:60px;width:584px;height:560px;box-sizing:border-box;background:#FFD15C;border:3px solid #171717;border-radius:14px;box-shadow:0 7px 0 0 #171717"><div style="position:absolute;left:28px;top:24px;width:32px;height:32px;box-sizing:border-box;border:2.5px solid #171717;border-radius:7px;background:#B4E3DB;color:#171717;font:700 14px/27px 'Helvetica Neue',Helvetica,Arial,sans-serif;text-align:center;text-decoration:none">1</div><div style="position:absolute;left:68px;top:24px;width:32px;height:32px;box-sizing:border-box;border:2.5px solid #171717;border-radius:7px;background:#B4E3DB;color:#171717;font:700 14px/27px 'Helvetica Neue',Helvetica,Arial,sans-serif;text-align:center;text-decoration:none">2</div><div style="position:absolute;left:108px;top:24px;width:32px;height:32px;box-sizing:border-box;border:2.5px solid #D51D44;border-radius:7px;background:#FFFFFF;color:#D51D44;font:700 14px/27px 'Helvetica Neue',Helvetica,Arial,sans-serif;text-align:center;text-decoration:line-through">3</div><div style="position:absolute;left:148px;top:24px;width:32px;height:32px;box-sizing:border-box;border:2.5px solid #171717;border-radius:7px;background:#B4E3DB;color:#171717;font:700 14px/27px 'Helvetica Neue',Helvetica,Arial,sans-serif;text-align:center;text-decoration:none">4</div><div class="fe-chip" style="position:absolute;left:188px;top:24px;width:32px;height:32px;box-sizing:border-box;border:2.5px solid #171717;border-radius:7px;background:#171717;color:#fff;font:700 14px/27px 'Helvetica Neue',Helvetica,Arial,sans-serif;text-align:center;text-decoration:none">5</div><div style="position:absolute;left:228px;top:24px;width:32px;height:32px;box-sizing:border-box;border:2.5px solid #171717;border-radius:7px;background:#FFFFFF;color:#171717;font:700 14px/27px 'Helvetica Neue',Helvetica,Arial,sans-serif;text-align:center;text-decoration:none">6</div><div style="position:absolute;left:268px;top:24px;width:32px;height:32px;box-sizing:border-box;border:2.5px solid #171717;border-radius:7px;background:#FFFFFF;color:#171717;font:700 14px/27px 'Helvetica Neue',Helvetica,Arial,sans-serif;text-align:center;text-decoration:none">7</div><div style="position:absolute;left:308px;top:24px;width:32px;height:32px;box-sizing:border-box;border:2.5px solid #171717;border-radius:7px;background:#FFFFFF;color:#171717;font:700 14px/27px 'Helvetica Neue',Helvetica,Arial,sans-serif;text-align:center;text-decoration:none">8</div><div style="position:absolute;left:348px;top:24px;width:32px;height:32px;box-sizing:border-box;border:2.5px solid #171717;border-radius:7px;background:#FFFFFF;color:#171717;font:700 14px/27px 'Helvetica Neue',Helvetica,Arial,sans-serif;text-align:center;text-decoration:none">9</div><div style="position:absolute;left:388px;top:24px;width:32px;height:32px;box-sizing:border-box;border:2.5px solid #171717;border-radius:7px;background:#FFFFFF;color:#171717;font:700 14px/27px 'Helvetica Neue',Helvetica,Arial,sans-serif;text-align:center;text-decoration:none">10</div><div style="position:absolute;left:118px;top:96px;width:420px;height:264px;transform:rotate(-3deg);background:#E4E1DA;border:3px solid #171717;box-shadow:7px 7px 0 0 #171717">
+<div style="position:absolute;inset:14px;overflow:hidden;background:#D9E3F5;border:2px solid #171717"><div class="fe-zoom" style="position:absolute;inset:0;transform-origin:286px 190px">
 <div style="position:absolute;inset:0;background:linear-gradient(#BFD0EC,#D9E3F5 55%)"></div>
 <div style="position:absolute;left:-40px;top:120px;width:300px;height:160px;border-radius:50%;background:#80A3DD"></div>
 <div style="position:absolute;left:170px;top:138px;width:320px;height:150px;border-radius:50%;background:#6B8FCB"></div>
@@ -955,17 +951,25 @@ footer.site{border-top:1px solid #D9D9D6;padding:28px 0 48px;color:#3D3D3D;font-
 <div style="position:absolute;left:330px;top:150px;width:60px;height:46px;background:#F9F8F5"></div><div style="position:absolute;left:322px;top:128px;width:0;height:0;border-left:38px solid transparent;border-right:38px solid transparent;border-bottom:24px solid #8C3B2E"></div>
 <svg width="34" height="24" viewBox="0 0 34 24" style="position:absolute;left:269px;top:178px;overflow:visible"><g fill="#151513"><path d="M7 9 Q8 6 12 6 L23 6 Q26 6 27 8 L28 12 Q28 15 25 15 L10 15 Q6 15 7 9Z"/><rect x="9" y="13" width="3" height="9" rx="1.2"/><rect x="14" y="13" width="3" height="9" rx="1.2"/><rect x="20" y="13" width="3" height="9" rx="1.2"/><rect x="24" y="13" width="3" height="9" rx="1.2"/><circle cx="29" cy="5.5" r="4.6"/><path d="M31 4 L34.5 6.5 L31.5 8.2Z"/><path d="M26.5 2 Q25.5 -1 28.5 0.8 L28 5Z" fill="#3D3D3D"/></g><path class="fe-tail" d="M7.5 9.5 Q3 7 2 2.5" stroke="#151513" stroke-width="2.2" fill="none" stroke-linecap="round" style="transform-origin:7.5px 9.5px"/></svg>
 </div>
-<div class="fe-ring" style="position:absolute;left:214px;top:134px;width:144px;height:112px;border:4px solid #FFB600;border-radius:18px;box-shadow:0 0 0 2px rgba(0,0,0,.25);box-sizing:border-box"></div>
-<div class="fe-tag" style="position:absolute;left:286px;top:90px;transform-origin:50% 100%;background:#FFB600;color:#151513;font-family:'Barlow Semi Condensed',Arial,sans-serif;font-weight:800;font-size:15px;letter-spacing:2px;text-transform:uppercase;padding:6px 12px;white-space:nowrap;box-shadow:0 3px 8px rgba(0,0,0,.3)">Found it!</div>
-</div></div></div>
-<div style="position: absolute; left: 72px; top: 72px; bottom: 64px; width: 470px; display: flex; flex-direction: column; justify-content: space-between">
-<div style="display: flex; flex-direction: column; gap: 20px">
-<p style="margin: 0; font-family:'Barlow Semi Condensed',Arial,sans-serif;font-weight:800; font-size: 15px; letter-spacing: 3px; text-transform: uppercase; color: #FFD23F">Experiment 16</p>
-<div style="width: 56px; height: 3px; background: #FFD23F"></div>
-<h2 style="margin: 0; font-family:'Newsreader',Georgia,serif; font-weight: 300; font-size: 84px; line-height: 0.98; letter-spacing: -0.5px">Fetch!</h2>
-<p style="margin: 0; font-size: 26px; line-height: 1.3; color: #CFCFCF; max-width: 430px">A dog is hiding in every picture. Find it before the clock runs out: 1,749 works from the collection, from easy to tiny.</p>
+<div class="fe-ring" style="position:absolute;left:226px;top:142px;width:120px;height:96px;border:5px solid #FFD15C;border-radius:50%;box-shadow:0 0 0 2.5px #171717,inset 0 0 0 2.5px #171717;box-sizing:border-box"></div>
+<div class="fe-tag" style="position:absolute;left:286px;top:94px;transform-origin:50% 100%;background:#fff;color:#171717;border:2.5px solid #171717;border-radius:7px;box-shadow:0 3px 0 0 #171717;font:900 17px 'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:-.5px;padding:5px 11px;white-space:nowrap">Found it!</div>
 </div>
-<img src="assets/nga-logo-white.svg" alt="National Gallery of Art" style="width: 205px; height: auto; display: block">
+<div style="position:absolute;right:-20px;top:-22px;width:50px;height:50px;border-radius:50%;background:#D51D44;border:3px solid #171717;color:#fff;font:900 30px/44px 'Helvetica Neue',Helvetica,Arial,sans-serif;text-align:center;transform:rotate(14deg)">!</div>
+</div><div style="position:absolute;left:28px;top:380px;width:250px;height:150px;box-sizing:border-box;background:#fff;border:3px solid #171717;border-radius:11px;box-shadow:0 5px 0 0 #171717;padding:16px 18px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;color:#171717">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-weight:700;font-size:13px;letter-spacing:2px">TIME LEFT</span><span style="font-weight:900;font-size:40px;letter-spacing:-2px;line-height:1">37<small style="font-size:17px;letter-spacing:0">s</small></span></div>
+<div style="height:10px;border-radius:9px;background:#E9E6DF;margin:10px 0 14px;overflow:hidden"><div class="fe-bar" style="height:100%;width:100%;background:#171717;border-radius:9px;transform-origin:0 50%"></div></div>
+<div style="font-weight:900;font-size:23px;letter-spacing:-1px;line-height:1.1">Find the dog.</div>
+</div>
+<div class="fe-pts" style="position:absolute;left:300px;top:440px;background:#B4E3DB;border:3px solid #171717;border-radius:11px;box-shadow:0 5px 0 0 #171717;padding:8px 16px;font:900 40px/1 'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:-2px;color:#171717">+168</div></div>
+</div>
+<div style="position:absolute;left:72px;top:72px;bottom:64px;width:470px;display:flex;flex-direction:column;justify-content:space-between">
+<div style="display:flex;flex-direction:column;gap:18px">
+<p style="margin:0;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:700;font-size:15px;letter-spacing:3px;text-transform:uppercase;color:#171717">Experiment 16</p>
+<div style="width:56px;height:3px;background:#171717"></div>
+<h2 style="margin:0;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:900;font-size:150px;line-height:.86;letter-spacing:-12px;color:#171717">Fetch<span style="color:#D51D44">!</span></h2>
+<p style="margin:0;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:26px;line-height:1.3;letter-spacing:-.6px;color:#171717;max-width:430px">A dog is hiding in every picture. Find it before the clock runs out: 1,749 works from the collection, from easy to tiny.</p>
+</div>
+<img src="assets/nga-logo-black.svg" alt="National Gallery of Art" style="width:205px;height:auto;display:block">
 </div>
 </div>
 </span></span>
