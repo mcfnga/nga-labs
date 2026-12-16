@@ -17,4 +17,5 @@ window.EXPERIMENT_LINKS = {
   "dogs-in-nga-art": "https://dogsofnga.netlify.app/",
   "cats-in-nga-art": "https://nga-cats-timeline-dec-p4m6.vercel.app/",
   "fetch": "https://nga-fetch-dogs.vercel.app/",
+  "swipe-with-meaning": "https://mcfnga.github.io/swipe-with-meaning/",
 };
