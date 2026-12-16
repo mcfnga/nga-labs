@@ -10,7 +10,7 @@ window.EXPERIMENT_LINKS = {
   "wallpaper-studio": "https://wallpaper-studio-theta.vercel.app/",
   "true-to-size": "https://true-size-eight.vercel.app/",
   "detail-doors": "https://mcfnga.github.io/detail-doors/",
-  "touchscreen-kiosk": "https://artwallnga.netlify.app/",
+  "touchscreen-kiosk": "https://koisk-touchscreen-2.vercel.app/",
   "stieglitz-key-set": "https://mcfnga.github.io/stieglitz/",
   "gemini-gel": "https://mcfnga.github.io/gemini/",
   "after-hours": "https://mcfnga.github.io/after-hours-gallery-quest/",
